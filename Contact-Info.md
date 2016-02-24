@@ -1,2 +1,2 @@
 Alexander Popov
-* pchel66694@gmail.com
+* a_popov {at} post.massbay.edu
